@@ -24,7 +24,7 @@ Every test case has a local identifier in the binary. This identifier may be dif
 The matrix representations:
 
 ```
-Execution matrix:                |  Pass/Fail matrix:                    
+Execution matrix:                |  Pass/Fail matrix: (1 means pass)            
                  Test cases      |                   Test cases
                0 1 2 3 4 5 6 7   |                 0 1 2 3 4 5 6 7
                - - - - - - - -   |                 - - - - - - - -
