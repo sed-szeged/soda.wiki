@@ -20,3 +20,8 @@ export TEST_NAME="sample-test"
 ```
 5. Execute your application.
 6. Hit Ctrl+C to stop the instrument server and save the output.
+
+
+##### Sample application:
+
+There is a sample application in the SoDA/cl/SodaTools/instrumentServer/sample directory. Execute test-sample.sh after you have started the instrument server.
