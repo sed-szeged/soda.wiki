@@ -34,4 +34,20 @@ Revision 14 |  0 1 1 1 1 0 1 1   |  Revision 14 |  0 1 0 0 1 0 1 1
          15 |  1 1 0 0 0 0 0 0   |           15 |  1 1 0 0 0 0 0 0
          16 |  1 1 0 0 1 1 0 0   |           16 |  1 1 0 0 1 0 0 0
 ```
+### Changes matrix
 
+The changes matrix represents the code element changes in multiple revisions of the program. The revision can be an SVN revision number or any other integer. The matrix stores the revision number and the string representation of the code elements. The change information is stored in a binary matrix.
+
+Every code element has a local identifier in the matrix and this identifier may be different than in the coverage matrix.
+
+The matrix representation:
+```
+                Code elements
+               0 1 2 3 4 5 6 7 8
+               - - - - - - - - -
+         12 |  0 1 1 0 1 0 0 1 0
+         13 |  0 1 0 1 1 0 1 1 0
+Revision 14 |  0 1 0 0 0 0 0 1 1
+         15 |  0 0 0 1 1 0 0 0 0
+         16 |  1 0 0 0 1 1 0 0 0
+```
