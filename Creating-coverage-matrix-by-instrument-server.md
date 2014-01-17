@@ -1,0 +1,1 @@
+The SoDA library has a command line tool that can create a SoDA coverage matrix when you executing your instrumented code. The tool name is _instrumentServer_.
