@@ -4,4 +4,4 @@
 
 ## How-To
 
-* Create coverage matrix by instrument server
+* [Create coverage matrix by using instrument server](https://github.com/sed-szeged/soda/wiki/Creating-coverage-matrix-by-using-instrument-server)
