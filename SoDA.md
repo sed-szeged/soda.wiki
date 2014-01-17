@@ -1,0 +1,1 @@
+* [Binary formats](https://github.com/sed-szeged/soda/wiki/Binary-formats)
