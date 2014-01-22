@@ -2,7 +2,7 @@ The SoDA library has a command line tool that can create a SoDA coverage matrix 
 
 Here you can find the steps to instrument your code using the GCC compiler and the instrumentation code provided by the library.
 
-1. You have to compile the SoDA/cl/instrumentServer/instrument.c into your project.
+1. You have to compile the src/cl/instrumentServer/instrument.c into your project.
 2. Start the instrumentServer command line tool:
 
 ```
