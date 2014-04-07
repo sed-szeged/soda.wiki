@@ -1,0 +1,1 @@
+Most of the algorithms are implemented by plugins. The plugins are loaded dynamically in the command line programs, so their functionality can be extended without modifying the main programs.
