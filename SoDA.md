@@ -1,6 +1,8 @@
 ### Documentation
 
 * [Binary formats](https://github.com/sed-szeged/soda/wiki/Binary-formats)
+* Command line programs:
+ * [[binaryDump]]
 
 ### How-To
 
