@@ -26,7 +26,7 @@ The plugin reads files with gcov extension line by line and stores the not filte
 
 If you have gcov files which you would like to filter from your coverage matrix than set `--filter-input-files` parameter in rawDatareader.
 
-The given regular expressions will be matched with the first line of the gcov file which contains a file path
+The given regular expressions will be matched with the first line of the gcov file which contains a file path.
 
 ### Code element names
 Code element names are combined from the file path and the line number.
