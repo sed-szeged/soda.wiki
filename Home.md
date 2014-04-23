@@ -3,6 +3,8 @@
 * [Binary formats](https://github.com/sed-szeged/soda/wiki/Binary-formats)
 * Command line programs:
  * [[binaryDump]]
+ * test-suite-score
+  * [[selected-revs-gen]]
 
 ### How-To
 
