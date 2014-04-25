@@ -4,7 +4,7 @@
 * Command line programs:
  * [[binaryDump]]
  * test-suite-score
-   * [[selected-revs-gen]]
+   * [[test-suite-score-json-gen]]
 
 ### How-To
 
