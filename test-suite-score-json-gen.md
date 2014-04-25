@@ -1,6 +1,6 @@
 This tool generates a complete json file which is used by [[test-suite-score]]. Test-suite-score-json-gen can be useful when you have numerous selected revisions.
 ```
--h, --help            show this help message and exit
+  -h, --help            show this help message and exit
   -c COVERAGE_DATA, --coverage-data COVERAGE_DATA
                         Path to the coverage matrix file
   -r RESULTS_DATA, --results-data RESULTS_DATA
