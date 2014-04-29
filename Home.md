@@ -2,9 +2,14 @@
 
 * [Binary formats](https://github.com/sed-szeged/soda/wiki/Binary-formats)
 * Command line programs:
+ * rawDataReader
  * [[binaryDump]]
+ * test-suite-reduction
+ * test-selection-statistics
+ * test-selections
  * test-suite-score
    * [[test-suite-score-json-gen]]
+ * test-suite-metrics
 
 ### How-To
 
