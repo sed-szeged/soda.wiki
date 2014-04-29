@@ -2,6 +2,7 @@
 
 * [Binary formats](https://github.com/sed-szeged/soda/wiki/Binary-formats)
 * Command line programs:
+ * instrumentServer
  * rawDataReader
  * [[binaryDump]]
  * test-suite-reduction
