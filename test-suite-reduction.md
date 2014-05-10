@@ -17,4 +17,8 @@ Json configuration file format:
         "output-dir": "output dir",
         "globalize": true
 }
+Options:
+  -h [ --help ]              Prints help message
+  -j [ --create-json-file ]  Creates a sample json file
+  -l [ --list-algorithms ]   Lists the reduction algorithms
 ```
