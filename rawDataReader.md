@@ -1,4 +1,4 @@
-This tool can create SoDA coverage, results and changeset matrices from raw data sources. RawDataReader converts the given data with the selected reader plugin to SoDA file format.
+This tool can create SoDA coverage, results and changeset matrices from raw data sources. RawDataReader converts the given data with the selected reader plugin to SoDA [[binary formats]].
 
 ```
 Allowed options:
