@@ -1,4 +1,4 @@
-This command line tool can create SoDA coverage matrix when you executing your instrumented code. You can find more information about how to create coverage from instrumented code [here](https://github.com/sed-szeged/soda/wiki/Creating-coverage-matrix-by-using-instrument-server).
+This command line tool can create SoDA coverage matrix when you executing your instrumented code. You can find more information about how to create coverage matrix from instrumented code [here](https://github.com/sed-szeged/soda/wiki/Creating-coverage-matrix-by-using-instrument-server).
 
 ```
 Allowed options:
