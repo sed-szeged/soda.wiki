@@ -2,15 +2,15 @@
 
 * [Binary formats](https://github.com/sed-szeged/soda/wiki/Binary-formats)
 * Command line programs:
- * instrumentServer
- * rawDataReader
+ * [[instrumentServer]]
+ * [[rawDataReader]]
  * [[binaryDump]]
- * test-suite-reduction
- * test-selection-statistics
- * test-selections
- * test-suite-score
+ * [[test-suite-reduction]]
+ * [[test-selection-statistics]]
+ * [[test-selections]]
+ * [[test-suite-score]]
    * [[test-suite-score-json-gen]]
- * test-suite-metrics
+ * [[test-suite-metrics]]
 
 ### How-To
 
