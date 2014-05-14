@@ -45,4 +45,4 @@ Output json file:
 ```
 
 ### Notes about the text files
-The tool reads the first valid number as `revision` from the name of the text files which can be found in the specified source directory. The text files contains the `failed-code-elements` line by line. Selected-revs-gen reads `total-failed-testcases` from the fails.csv file which contains `revision`, `total-failed-testcases` pairs.
+The tool reads the first valid number as `revision` from the name of the text files which can be found in the specified source directory. The text files contains the `failed-code-elements` line by line. Test-suite-score-json-gen reads `total-failed-testcases` from the fails.csv file which contains `revision`, `total-failed-testcases` pairs.
