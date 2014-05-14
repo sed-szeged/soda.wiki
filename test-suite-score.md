@@ -16,19 +16,19 @@ Options:
 
 Json configuration file format:
 {
-        "coverage-data": "coverage file path",
-        "results-data": "results file path",
-        "cluster-algorithm": "the name of the cluster algorithm to run before calculating the scores",
-        "fault-localization-techniques": [ "list of fault localization techniques to use" ],
-        "globalize": true,
-        "output-dir": "output directory",
-        "selected-revisions":
-        [ // multiple revisions with the required parameters
-                {
-                        "revision": 1,
-                        "failed-code-elements": [ "list of code elements that casue the failure of the test cases (by their string representation)" ],
-                        "total-failed-testcases": 125 //The total number of failing testcases in the whole test suite (without any reduction or selection and clusterization).
-                }
-        ]
+    "coverage-data": "coverage file path",
+    "results-data": "results file path",
+    "cluster-algorithm": "the name of the cluster algorithm to run before calculating the scores",
+    "fault-localization-techniques": [ "list of fault localization techniques to use" ],
+    "globalize": true,
+    "output-dir": "output directory",
+    "selected-revisions":
+    [ // multiple revisions with the required parameters
+        {
+            "revision": 1,
+            "failed-code-elements": [ "list of code elements that casue the failure of the test cases (by their string representation)" ],
+            "total-failed-testcases": 125 //The total number of failing testcases in the whole test suite (without any reduction or selection and clusterization).
+        }
+   ]
 }
 ```
