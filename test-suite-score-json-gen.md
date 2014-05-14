@@ -35,7 +35,7 @@ failedCodeElement2
 failedCodeElement3
 ```
 
-Output json file:
+Selected revisions part of the output json file:
 ```
 {
 "revision": 1,
