@@ -1,5 +1,10 @@
 Plugin base gen is a tool which creates the base files of a new plugin. The tool also changes and creates the required cmake files for compiling.
 
+### Plugin naming recommendations
+The name of the new plugin should follow the CamelCase naming convention.
+
+Example plugin name: TestPerFile
+
 ```
 usage: plugin-base-gen.ph [-h] [-n PLUGIN_NAME] [-t PLUGIN_TYPE] [-l]
                           [-d PLUGIN_DIRECTORY]
