@@ -2,9 +2,9 @@ This tool runs measurements on selections of the specified data which are select
 
 ```
 USAGE:
-        test-selections [-h|l|j]
-        test-selections json file path
-        test-selections directory which contains one or more json files
+        test-suite-selections [-h|l|j]
+        test-suite-selections json file path
+        test-suite-selections directory which contains one or more json files
 
 Options:
   -h [ --help ]              Prints help message
