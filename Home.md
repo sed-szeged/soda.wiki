@@ -7,7 +7,7 @@
  * [[binaryDump]]
  * [[test-suite-reduction]]
  * [[test-selection-statistics]]
- * [[test-selections]]
+ * [[test-suite-selections]]
  * [[test-suite-score]]
    * [[test-suite-score-json-gen]]
  * [[test-suite-metrics]]
