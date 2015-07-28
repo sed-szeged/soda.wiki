@@ -18,3 +18,8 @@
 * [Create coverage matrix by using instrument server](https://github.com/sed-szeged/soda/wiki/Creating-coverage-matrix-by-using-instrument-server)
 * [[Plugin system]]
  * [[plugin-base-gen]]
+
+### Future plans
+
+* Extend the results binary format to be able to store more state of the test cases e.g.: the test existed in the revision or not
+* Modify the results binary to be able to store git commit hashes with timestamps
