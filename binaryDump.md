@@ -11,7 +11,7 @@ Allowed options:
   --dump-results-testcases arg      Save the test cases stored in the results binary.
   --dump-results-revisions arg      Save the revisions stored in the results binary.
   --dump-results-execution arg      Save the execution information stored in the results binary.
-  --dump-results-passfail arg       Save the pass fail information stored in the results binary.
+  --dump-results-passfail arg       Save the pass/fail information stored in the results binary. (If there is a 0th revision in the results matrix, then it is used to calculate the number of changes in the results vector e.g., a test case which was listed as passed in the 0th revision, but it failed in the nth revision counts as one newly failed test case.)
   -x [ --load-changes ] arg         The changeset binary to work with.
   --dump-changes-code-elements arg  Save the changed code elements stored in the changeset binary.
   -w [ --with-names ]               Save the coverage data and results data with names instead of ids.
